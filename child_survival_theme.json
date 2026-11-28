@@ -1,0 +1,33 @@
+{
+  "name": "Child Survival Nigeria",
+  "dataColors": ["#D55E00", "#8C8C8C", "#0072B2", "#009E73", "#CC79A7", "#56B4E9", "#E69F00", "#000000"],
+  "background": "#FFFFFF",
+  "foreground": "#1A202C",
+  "tableAccent": "#0072B2",
+  "good": "#0072B2",
+  "neutral": "#8C8C8C",
+  "bad": "#D55E00",
+  "maximum": "#7F2704",
+  "center": "#FD8D3C",
+  "minimum": "#FFF5EB",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#1A202C" },
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1A202C" },
+    "header":  { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#1A202C" },
+    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#2D3748" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": false }],
+        "visualHeader": [{ "show": true }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F4F6F8" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
